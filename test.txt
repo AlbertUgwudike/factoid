@@ -1,0 +1,29 @@
+factoid add -c "Infectious Disease" -p "Organism associated with erythema multiform" -a "Mycoplasma pneumoniae" &&
+factoid add -c "Haematology" -p "Montoring of unfractionated heparin" -a "APTT" &&
+factoid add -c "Psychiatry" -p "Psychzo poor indicators" -a "Young, male, insiduous, family, low IQ" &&
+factoid add -c "Endocrinology" -p "Mangagment of Conns vs hyperplaisa" -a "Surgery vs Spiro" &&
+factoid add -c "Cardiology" -p "Mx for HFpEF" -a "Spiro + Dapa" &&
+factoid add -c "Otorhinolaryngology" -p "Malignant otitis externa Tx" -a "Ciprofloxacin" &&
+factoid add -c "Respiratory" -p "CO poisoning most common feature" -a "Headache (90%), NV, Vert, Conf" &&
+factoid add -c "Neurology" -p "Duration for CFS diagnosis" -a "3/12" &&
+factoid add -c "Renal" -p "Most likely post-transplant cancer" -a "Squamous Skin Ca" &&
+factoid add -c "Paediatrics" -p "MMR Vaccine" -a "12-15 months and 3-4 years, remember 4 week rule for IM" &&
+factoid add -c "Geriatrics" -p "AAA screenign UK" -a "Single US at 65, 3-4.4(12), 4.5-5.5(3), >5.5(refer)" &&
+factoid add -c "Gastroenterology" -p "UGI variceal Bleed initial Mx" -a "Abx + Terlipressin --> then endoscopy" &&
+factoid add -c "Gynaecology" -p "SSRIs in pregnancy" -a "Can be risky, need ot wigh up risks/benefits, never paroxetine" &&
+factoid add -c "Dermatology" -p "Management of allopecia areata" -a "Steroid cream + refer to big leagues" &&
+factoid add -c "Pharmacology" -p "Tx trigemminal neuralgia" -a "Carbamezapine" &&
+factoid add -c "Rheumatology" -p "Back pain red flags" -a "Night, truama, out 20-50, malig, systemic" &&
+factoid add -c "Ophthalmology" -p "Orbital Compartment Syndrome" -a "Canthotomy" &&
+
+factoid add -c "Gynaecology" -p "Chlamydia in pregnancy" -a "Azithromicin, 2nd Amox" &&
+factoid add -c "Gynaecology" -p "Nitrofurantoin and pregnancy" -a "Can take early on, always treat" &&
+factoid add -c "Gynaecology" -p "Antenatal 8 - 12 weeks" -a "Booking, should be < 10" &&
+factoid add -c "Gynaecology" -p "Antenatal 10 - 13+6 weeks" -a "Dating scan, exclude twins" &&
+factoid add -c "Gynaecology" -p "Antenatal 11 - 13+6 weeks" -a "Downs screen inc Nuchal" &&
+factoid add -c "Gynaecology" -p "Antenatal 16 weeks" -a "Anomaly results, consider iron if < 11" &&
+factoid add -c "Gynaecology" -p "Antenatal 25 weeks" -a "Primip visit" &&
+factoid add -c "Gynaecology" -p "Antenatal 28 weeks" -a "2nd anaemia screen, 1st D" &&
+factoid add -c "Gynaecology" -p "Antenatal 34 weeks" -a "2nd D" &&
+factoid add -c "Gynaecology" -p "Antenatal 36 weeks" -a "ECV, VitK" &&
+factoid add -c "Paediatrics" -p "Rotavirus vaccine" -a "2 month and 3 month else intess" &&
